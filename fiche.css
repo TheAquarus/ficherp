@@ -1,0 +1,66 @@
+#wrapperpres11{
+  width: 500px;
+  padding: 20px;
+  color: #808080;
+  border: 1px solid #000;
+  margin: 0 auto;
+}
+#titlepres11{
+  text-align: center;
+  font-family: Lateef;
+  text-transform: uppercase;
+  font-size: 20px;
+  letter-spacing: 5px;
+  text-shdow: 1px 1px 1px #000;
+}
+#partnerpres11{
+  text-align: center;
+  font-family: Vollkorn SC;
+  margin: 10px 0 0 0;
+  font-size: 12px;
+}
+#textepres11{
+  margin: 20px 0 0 0;
+  text-align: justify;
+  font-family: Arial;
+  font-size: 12px;
+}
+#imgpres11{
+  width: 150px;
+  height: 97px;
+  float: left;
+  background-size: cover;
+  background-position: center center;
+  background-repeat: no-repeat;
+  margin: 0 10px 0 0;
+}
+#clearpres11{
+  clear: both;
+}
+#creditspres11{
+  text-align: center;
+  font-family: 'Segoe UI', Arial;
+  font-size: 9px;
+  letter-spacing: 2px;
+}
+/*
+     FILE ARCHIVED ON 02:16:42 Aug 22, 2025 AND RETRIEVED FROM THE
+     INTERNET ARCHIVE ON 12:46:52 Dec 08, 2026.
+     JAVASCRIPT APPENDED BY WAYBACK MACHINE, COPYRIGHT INTERNET ARCHIVE.
+
+     ALL OTHER CONTENT MAY ALSO BE PROTECTED BY COPYRIGHT (17 U.S.C.
+     SECTION 108(a)(3)).
+*/
+/*
+playback timings (ms):
+  captures_list: 1.033
+  exclusion.robots: 0.123
+  exclusion.robots.policy: 0.107
+  esindex: 0.021
+  cdx.remote: 19.266
+  LoadShardBlock: 260.475 (3)
+  PetaboxLoader3.datanode: 253.39 (5)
+  PetaboxLoader3.resolve: 122.338 (2)
+  load_resource: 297.047
+  loaddict: 127.26
+*/
